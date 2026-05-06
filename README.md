@@ -1,4 +1,7 @@
 ## Hi there 👋
+My name is Erik Regel and I am a student at Mariano-Josephinum in Hildesheim, Germany, currently completing my Abitur.
+I am trying to learn webdevelopment to eventually enter the informatics course at TU Munich.
+I`ll try my best to add something useful to the world!
 
 <!--
 **lammjeden-sudo/lammjeden-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
